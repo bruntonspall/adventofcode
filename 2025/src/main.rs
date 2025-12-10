@@ -6,6 +6,7 @@ mod day1;
 mod day2;
 mod day3;
 mod day4;
+mod day5;
 mod utils;
 
 const DAYS: &[Day] = &[
@@ -56,6 +57,14 @@ const DAYS: &[Day] = &[
         filename: "input/2025/day04.txt",
         solve_part1: day4::calculate_part1,
         solve_part2: day4::calculate_part2,
+    },
+    Day {
+        year: 2025,
+        day: 5,
+        name: "2025 Day 5",
+        filename: "input/2025/day05.txt",
+        solve_part1: day5::calculate_part1,
+        solve_part2: day5::calculate_part2,
     },
     // Add more days here as needed
 ];

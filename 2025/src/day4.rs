@@ -1,8 +1,5 @@
-use std::collections::HashSet;
-
-use clap::value_parser;
-
 use crate::utils::Coordinate;
+use std::collections::HashSet;
 
 fn neighbours(coord: &Coordinate) -> HashSet<Coordinate> {
     let mut res = HashSet::new();
@@ -44,9 +41,8 @@ pub fn calculate_part2(input: &str) -> usize {
     let mut grid = parse_grid(input);
     let mut has_valid_neighbours = true;
     let mut total = 0;
-    let mut valid_neighbours = HashSet::new();
     while has_valid_neighbours {
-        valid_neighbours = grid
+        let mut valid_neighbours: HashSet<&Coordinate> = grid
             .iter()
             .filter(|coord| count_neighbours(&grid, coord) < 4)
             .collect();
